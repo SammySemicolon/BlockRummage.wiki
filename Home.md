@@ -41,7 +41,7 @@ Here's an example of that:
       },
       "chance" : 1.0,
       "amount": 1
-    }
+    },
     {
       "output": {
         "item" : "minecraft:flint"
