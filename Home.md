@@ -18,7 +18,6 @@ Specify the ingredient as **ingredient**
 Specify the tool action as **tool_action**
 
 You may also specify a **durability_cost** which will damage the item on successful and unsuccessful block rummaging. You can't damage your hand though.
-
 When dealing with **block_rummage:matching_ingredient** you may also specify **consume_item** as **true**. This will instead use durability cost as an amount to reduce the held item's quantity by.
 
 
