@@ -1,6 +1,6 @@
 ## Here's a quick guide on how to use the "Rummage Through Blocks - Pebbles Not Included"! mod.
 
-To begin, create a datapack and create a **data/mod_id/rummaging_ directory**. If you're not sure what to set the mod id to, just use **block_rummage**. Next, create a json file to store your rummaging entry. It should contain the following:
+To begin, create a datapack and create a **data/mod_id/rummaging** directory. If you're not sure what to set the mod id to, just use **block_rummage**. Next, create a json file to store your rummaging entry. It should contain the following:
 
 **id** - the internal id which will be used to reference the entry.
 
